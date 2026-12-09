@@ -1,4 +1,4 @@
-# jemdoc: menu{MENU}{index.html}
+# jemdoc: addcss{css/home.css}
 = Ruchun Zuo
 
 ~~~
@@ -12,6 +12,7 @@ Shanghai Normal University\n
 - [https://scholar.google.com/citations?user=xxbWrUUAAAAJ Google Scholar]
 - [https://github.com/zuoruchun GitHub]
 - [https://orcid.org/0009-0008-9629-5072 ORCID]
+- [https://www.researchgate.net/profile/Ruchun-Zuo ResearchGate]
 - [https://www.webofscience.com/wos/author/record/95898619 Web of Science]
 # - [CV.pdf CV]
 
@@ -33,13 +34,30 @@ I have been awarded funding from the China Scholarship Council (CSC) and will vi
 - Numerical Methods for Stochastic Differential Equations
 - AI4Control
 
-== Academic Service
+~~~
+{}{raw}
+<section id="publications">
+~~~
 
-*Reviewer*
+== Recent Publications
 
-- /Journal of Computational and Applied Mathematics/
+/(*: Corresponding author)/
+
+#include{recent-publications.jemdoc}
+
+~~~
+{}{raw}
+<a class="publication-link-note" href="publications.html">(see all publications)</a>
+</section>
+~~~
 
 == Talks
 
 - 14th Student Forum of the Technical Committee on Control Theory (TCCT), November 6, 2026. {{<a href="files/slides/TCCT2026.pdf">[slides]</a>}}
 - The 4th Graduate Forum on Numerical Methods for Stochastic Differential Equations, Tianyuan Mathematical Center in Northeast China, August 8, 2026. {{<a href="files/slides/Tianyuan2026.pdf">[slides]</a>}}
+
+== Academic Service
+
+*Reviewer*
+
+- /Journal of Computational and Applied Mathematics/

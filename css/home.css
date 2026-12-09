@@ -1,0 +1,23 @@
+#layout-content {
+	box-sizing: border-box;
+	max-width: 64rem;
+	margin-inline: auto;
+}
+
+.publication-link-note {
+	display: inline-flex;
+	align-items: center;
+	min-height: 44px;
+	font-style: italic;
+}
+
+.publication-link-note:hover {
+	border-bottom: 0;
+	text-decoration: underline;
+}
+
+@media screen and (max-width: 760px) {
+	#layout-content #toptitle {
+		padding-right: 0;
+	}
+}
